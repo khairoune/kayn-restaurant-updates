@@ -1,8 +1,8 @@
 {
- "version": "0.1.4",
- "file": "kayn-restaurant-0.1.4.zip",
- "sha256": "c6d4f90252ea2d1d4f37728b98d0be0a1b49633752fae7721531dbac10cd7c9c",
- "size": 998822,
- "date": "2026-12-08T09:26:36.825Z",
- "notes": "Pourquoi cette mise à jour : sur une installation neuve, la carte des plats était vide et « Nouveau plat » restait grisé. Vous pouvez maintenant charger la carte d'exemple (39 plats avec photos) en un clic, ou créer votre première catégorie directement."
+ "version": "0.1.5",
+ "file": "kayn-restaurant-0.1.5.zip",
+ "sha256": "277f2afa670608d9ba16acb8305b939a7979b0acc7d3bd00a5816b02555a95f5",
+ "size": 998494,
+ "date": "2026-12-08T09:42:51.172Z",
+ "notes": "Pourquoi cette mise à jour : le bandeau « Serveur · postes connectés » passe en bas du menu (comme la Supérette), et l'adresse du réseau local du restaurant s'affiche en premier, avant une adresse de VPN que les autres PC ne peuvent pas joindre."
 }
