@@ -1,8 +1,8 @@
 {
- "version": "0.1.1",
- "file": "kayn-restaurant-0.1.1.zip",
- "sha256": "9ff5474c33792ef81c629271539f80be5109bf93422a79eb97c4af5aa6aa7043",
- "size": 990500,
- "date": "2026-12-08T07:55:42.394Z",
- "notes": "Pourquoi cette mise à jour : plusieurs PC sur le même restaurant. Les autres caisses, la cuisine et le bureau trouvent le serveur tout seuls (Setup « Poste »), les téléphones par QR code. Si le serveur se coupe : bandeau rouge et reconnexion automatique. Nouveau bouton « Assistance » : le diagnostic du PC part chez KAYN Services (et tout seul après une panne)."
+ "version": "0.1.2",
+ "file": "kayn-restaurant-0.1.2.zip",
+ "sha256": "1610ecbe9a7694739a511fd4213c3d42acfacf3ecba2c73b3a03e3b50e3053b5",
+ "size": 991164,
+ "date": "2026-12-08T08:40:53.165Z",
+ "notes": "Pourquoi cette mise à jour : correction des postes. Quand le PC serveur a plusieurs cartes réseau (Wi-Fi et câble), les autres PC croyaient voir plusieurs serveurs et ne se connectaient pas tout seuls. Ils se connectent maintenant directement."
 }
